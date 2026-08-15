@@ -1,4 +1,6 @@
-libromongodb
-============
+# libromongodb
 
-Libro en Espanol sobre NoSQL y MongoDB
+Libro en Español sobre NoSQL y MongoDB
+
+## Estructura
+Los capítulos están organizados en carpetas.
